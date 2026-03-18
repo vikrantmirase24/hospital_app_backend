@@ -1,0 +1,11 @@
+name,company,type,price,stock,expiry_date,status
+Paracetamol,Cipla,Tablet,10,200,2026-12-30,active
+Dolo 650,Micro Labs,Tablet,15,300,2026-05-20,active
+Crocin,GSK,Syrup,50,100,2025-08-15,active
+Amoxicillin,Sun Pharma,Capsule,80,150,2026-03-10,active
+Azithromycin,Dr Reddy,Tablet,120,90,2025-11-22,active
+Ibuprofen,Abbott,Tablet,25,250,2026-09-18,active
+Cough Syrup,Benadryl,Syrup,95,60,2025-12-01,active
+Vitamin C,HealthKart,Tablet,40,180,2027-01-05,active
+Calcium Tablet,Shelcal,Tablet,75,120,2026-07-14,active
+ORS Powder,Dabur,Powder,20,500,2027-02-28,active
